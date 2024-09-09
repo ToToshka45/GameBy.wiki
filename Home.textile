@@ -1,0 +1,73 @@
+Welcome to the OtusRepos wiki!
+
+
+[GitHub](https://github.com/)  
+[[my internal link|Hi the third]]
+
+<https://github.com/>
+
+https://github.com/
+
+This is the first page!  
+This is the first page!  
+This is the first page!  
+This is the first page!
+
+
+* one
+* two
+- free
+- four
+
+    heh
+
+    heh
+
+      heh
+
+        heh
+
+          heh
+
+
+
+1) asd
+
+    fve
+    fve  
+    fve
+
+2) asd
+
+3) asd
+
+1. asd
+
+2. asd
+
+3. asd
+
+1 — asd
+
+2 — asd
+
+3 — asd
+
+
+
+
+***
+![ыыы](https://www.pngwing.com/ru/free-png-tqxay)
+
+![фыв](https://png.klev.club/10003-vk-znachok.html)
+
+`Console.WriteLine("Hello World 0 !")          
+Console.WriteLine("Hello World 1 !")  
+Console.WriteLine("Hello World 2 !")    
+Console.WriteLine("Hello World 3 !")`
+
+>Lorem ipsum?
+>Lorem ipsum?
+>Lorem ipsum?<
+
+<Lorem ipsum?
