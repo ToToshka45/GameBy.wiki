@@ -1,5 +1,16 @@
 Welcome to the OtusRepos wiki!
 
+| one | two  | three |   |   |
+|-----|------|-------|---|---|
+| hi  |      |       |   |   |
+|     | hehe |       |   |   |
+|     |      |       |   |   |
+
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
 
 [GitHub](https://github.com/)  
 [[my internal link|Hi the third]]
@@ -52,6 +63,10 @@ This is the first page!
 2 — asd
 
 3 — asd
+
+
+
+![17136956395482](https://github.com/user-attachments/assets/c6262b34-6869-4f4e-bece-f8bb004a9700)
 
 
 
