@@ -1,1 +1,1 @@
-Some Footer
+Some Custom Footer
