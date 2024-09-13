@@ -28,6 +28,11 @@
       нужно просто
       добавить пробелов
 
+### Создание горизонтальной черты
+___
+***
+---
+
 
 | one | two  | three |   |   |
 |-----|------|-------|---|---|
@@ -54,44 +59,11 @@ This is the first page!
 This is the first page!
 
 
-* one
-* two
-- free
-- four
-
-    heh
-
-    heh
-
-      heh
-
-        heh
-
-          heh
 
 
 
-1) asd
 
-    fve
-    fve  
-    fve
 
-2) asd
-
-3) asd
-
-1. asd
-
-2. asd
-
-3. asd
-
-1 — asd
-
-2 — asd
-
-3 — asd
 
 
 
