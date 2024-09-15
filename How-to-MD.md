@@ -23,16 +23,31 @@
 5) В начале
 
 ### Создание блоков кода
-    Чтобы создать
-    блок кода
-      нужно просто
-      добавить пробелов
+	static void Main( string[] args )
+	{
+		Console.WriteLine( "Hello, World!" );
+
+		for ( int i = 0; i < 100; i++ )
+		{
+			Console.WriteLine( $"Итерация #: {i}" );
+		}
+
+		Console.WriteLine( "The End!" );
+	}
 
 Ещё можно сделать вот так:  
 ```
-Некий блок
-вашего
-кода
+static void Main( string[] args )
+{
+	Console.WriteLine( "Hello, World!" );
+
+	for ( int i = 0; i < 100; i++ )
+	{
+		Console.WriteLine( $"Итерация #: {i}" );
+	}
+
+	Console.WriteLine( "The End!" );
+}
 ```
 
 ### Создание линии с кодом
